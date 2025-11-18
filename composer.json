@@ -1,0 +1,28 @@
+{
+    "name": "iboxs/iboxs-dumper",
+    "description": "Dumper extend for iboxsphp",
+    "license": "Apache-2.0",
+    "authors": [
+        {
+            "name": "itlattice",
+            "email": "itlattice@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "iboxs\\dumper\\": "src"
+        },
+        "files": [
+            "src/helper.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "iboxs\\tests\\dumper\\": "tests/"
+        }
+    },
+    "require": {
+        "php": ">=8.0.2",
+        "symfony/var-dumper": ">=6.0"
+    }
+}
